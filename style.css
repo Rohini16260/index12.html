@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #18b68e;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+.nav-links li a:hover {
+color: #18b68e;
+}
+
+.btn-primary {
+    background: #18b68e;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.btn-primary:hover {
+    color: #000;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+}
+
+.hero-left {
+    width: 45%;
+}
+
+.hero-left h2 {
+    font-size: 42px;
+    font-weight: 500;
+    color: #000;
+}
+
+.hero-left h1 {
+    font-size: 52px;
+    font-weight: 700;
+    color: #000;
+}
+
+.hero-left p {
+    margin: 20px 0;
+    line-height: 1.7;
+    color: #555;
+}
+
+.btn-large {
+    padding: 14px 30px;
+    font-size: 16px;
+}
+
+.hero-right {
+    position: relative;
+    width: 50%;
+}
+
+.circle {
+    width: 420px;
+    height: 420px;
+    background: #18b68e;
+    border-radius: 50%;
+    position: absolute;
+    right: 50px;
+    top: 20px;
+}
+
+.doctor-img {
+    width: 400px;
+    height: 500px;
+    position: relative;
+    z-index: 2;
+    margin-left: 200px;
+}
+
+.card {
+    background: #fff;
+    padding: 18px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: absolute;
+    z-index: 3;
+}
+
+.active-clients {
+    top: 80px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.active-clients .icon {
+    font-size: 26px;
+}
+
+.offer-card {
+    bottom: 50px;
+    right: 30px;
+}
+
+.offer-card ul {
+    list-style: none;
+}
+
+.offer-card li {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
